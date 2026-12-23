@@ -1,7 +1,0 @@
-#Allow directories
-!*/
-
-#Allow C files, Makefile & README
-!*.c
-!Makefile
-!README>md
