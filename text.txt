@@ -1,0 +1,36 @@
+CHALLENGE 1 Sequential sorting algorithms
+
+pg 30/50
+'''
+[Exs 3]
+[Exs 4]
+[Exs 5]
+Analyze listing 3.1 by adding printf calls for intermediate values of x.
+Describe the use of the parameters argc and argv in listing 3.1.
+Print out the values of eps1m01, and observe the output when you change them slightly.
+'''
+
+pg 35/52
+'''
+[Exs 6]
+Test the example switch statement in a program. See what happens if you leave out some of the break
+statements.
+'''
+
+CHALLENGE 2 Numerical derivatives
+
+CHALLENGE 3 π
+
+CHALLENGE 4 Union-Find
+
+pg 59/76
+'''
+[Exs 1]
+Show that if the minimal and maximal values for signed long long have similar properties, the smallest
+integer value for the platform can’t be written as a combination of one literal with a minus sign.
+[Exs 2] Show that if the maximum unsigned is 216 − 1, then -0x8000 has value 32768, too.
+[Exs 3] Show that the expressions -1U, -1UL, and -1ULL have the maximum values and type as the three non-
+promoted unsigned types, respectively.
+'''
+
+CHALLENGE 5 Complex numbers
